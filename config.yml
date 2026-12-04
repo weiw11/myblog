@@ -7,10 +7,19 @@ buildDrafts: false
 buildFuture: false
 buildExpired: false
 
-ignoreLogs:
-  - warning-goldmark-raw-html
-
 # googleAnalytics: UA-123-45
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    noClasses: false
+    # anchorLineNos: true
+    # codeFences: true
+    # guessSyntax: true
+    # lineNos: true
+    # style: monokai
 
 pagination:
   pagerSize: 5
@@ -150,11 +159,3 @@ menu:
 
 # Read: https://github.com/adityatelange/hugo-PaperMod/wiki/FAQs#using-hugos-syntax-highlighter-chroma
 pygmentsUseClasses: true
-markup:
-  highlight:
-    noClasses: false
-    # anchorLineNos: true
-    # codeFences: true
-    # guessSyntax: true
-    # lineNos: true
-    # style: monokai
