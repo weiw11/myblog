@@ -1,0 +1,17 @@
+/* Keyboard keys (<kbd>), sized like PaperMod's inline code with a key-cap edge. */
+
+.md-content kbd {
+  display: inline-block;
+  padding: 0.1rem 0.4rem;
+  font-family: inherit;
+  font-size: 0.78em;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--primary);
+  background: var(--code-bg);
+  border: 1px solid var(--tertiary);
+  border-bottom-width: 3px;
+  border-radius: 6px;
+  vertical-align: 0.1em;
+  white-space: nowrap;
+}
