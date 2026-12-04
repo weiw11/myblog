@@ -1,4 +1,5 @@
 baseURL: "https://blog.weiwang.dev/"
+locale: en-us
 title: "Wei's Blog"
 theme: PaperMod
 
