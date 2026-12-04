@@ -5,7 +5,7 @@
     <link>https://blog.weiwang.dev/tags/snippet/</link>
     <description>Recent content in Snippet on Wei&#39;s Blog</description>
     <generator>Hugo</generator>
-    <language>en</language>
+    <language>en-us</language>
     <lastBuildDate>Tue, 14 Feb 2023 21:12:41 -0500</lastBuildDate>
     <atom:link href="https://blog.weiwang.dev/tags/snippet/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -23,11 +23,11 @@
 
 
 
-&lt;div class=&#34;tabs shadow&#34;&gt;
+&lt;div class=&#34;tabs&#34;&gt;
   
     &lt;input
       type=&#34;radio&#34;
-      class=&#34;tab-control hidden&#34;
+      class=&#34;tab-control&#34;
       name=&#34;tabs-create_pdf&#34;
       id=&#34;tabs-create_pdf-0&#34;
       checked=&#34;checked&#34;
@@ -35,7 +35,7 @@
     &lt;label for=&#34;tabs-create_pdf-0&#34; class=&#34;tab-label&#34;&gt;
       CreatePDF.ps1
     &lt;/label&gt;
-    &lt;div class=&#34;hidden tab-content&#34;&gt;
+    &lt;div class=&#34;tab-content&#34;&gt;
       &lt;p&gt;Creates a PDF by prompted input text in user &lt;code&gt;Desktop&lt;/code&gt;.&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-sh&#34; data-lang=&#34;sh&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nv&#34;&gt;$TextFile&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; Read-Host -Prompt &lt;span class=&#34;s1&#34;&gt;&amp;#39;File name&amp;#39;&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nv&#34;&gt;$TextFile&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;nv&#34;&gt;$TextFile&lt;/span&gt;.ToLower&lt;span class=&#34;o&#34;&gt;()&lt;/span&gt;.Replace&lt;span class=&#34;o&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s1&#34;&gt;&amp;#39; &amp;#39;&lt;/span&gt;, &lt;span class=&#34;s1&#34;&gt;&amp;#39;&amp;#39;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;)&lt;/span&gt;
@@ -90,7 +90,7 @@
   
     &lt;input
       type=&#34;radio&#34;
-      class=&#34;tab-control hidden&#34;
+      class=&#34;tab-control&#34;
       name=&#34;tabs-create_pdf&#34;
       id=&#34;tabs-create_pdf-1&#34;
       
@@ -98,7 +98,7 @@
     &lt;label for=&#34;tabs-create_pdf-1&#34; class=&#34;tab-label&#34;&gt;
       CreatePDFs.ps1
     &lt;/label&gt;
-    &lt;div class=&#34;hidden tab-content&#34;&gt;
+    &lt;div class=&#34;tab-content&#34;&gt;
       &lt;p&gt;Create multiple PDFs based on text file in .docx file directory.&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-sh&#34; data-lang=&#34;sh&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nv&#34;&gt;$Word&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; New-Object -ComObject word.application
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nv&#34;&gt;$Word&lt;/span&gt;.Visible &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;nv&#34;&gt;$False&lt;/span&gt;
@@ -147,7 +147,7 @@
   
     &lt;input
       type=&#34;radio&#34;
-      class=&#34;tab-control hidden&#34;
+      class=&#34;tab-control&#34;
       name=&#34;tabs-create_pdf&#34;
       id=&#34;tabs-create_pdf-2&#34;
       
@@ -155,7 +155,7 @@
     &lt;label for=&#34;tabs-create_pdf-2&#34; class=&#34;tab-label&#34;&gt;
       sites.txt
     &lt;/label&gt;
-    &lt;div class=&#34;hidden tab-content&#34;&gt;
+    &lt;div class=&#34;tab-content&#34;&gt;
       &lt;p&gt;Example &lt;code&gt;.txt&lt;/code&gt; file content for &lt;code&gt;CreatePDFs.ps1&lt;/code&gt;&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-text&#34; data-lang=&#34;text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;linkedin
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;indeed

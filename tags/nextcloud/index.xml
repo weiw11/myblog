@@ -5,7 +5,7 @@
     <link>https://blog.weiwang.dev/tags/nextcloud/</link>
     <description>Recent content in Nextcloud on Wei&#39;s Blog</description>
     <generator>Hugo</generator>
-    <language>en</language>
+    <language>en-us</language>
     <lastBuildDate>Mon, 13 Feb 2023 12:15:03 -0500</lastBuildDate>
     <atom:link href="https://blog.weiwang.dev/tags/nextcloud/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -22,11 +22,11 @@
 
 
 
-&lt;div class=&#34;tabs shadow&#34;&gt;
+&lt;div class=&#34;tabs&#34;&gt;
   
     &lt;input
       type=&#34;radio&#34;
-      class=&#34;tab-control hidden&#34;
+      class=&#34;tab-control&#34;
       name=&#34;tabs-nc_scripts&#34;
       id=&#34;tabs-nc_scripts-0&#34;
       checked=&#34;checked&#34;
@@ -34,7 +34,7 @@
     &lt;label for=&#34;tabs-nc_scripts-0&#34; class=&#34;tab-label&#34;&gt;
       NextcloudOn.sh
     &lt;/label&gt;
-    &lt;div class=&#34;hidden tab-content&#34;&gt;
+    &lt;div class=&#34;tab-content&#34;&gt;
       &lt;p&gt;Script to turn &lt;strong&gt;on&lt;/strong&gt; Nextcloud Maintenance mode&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-sh&#34; data-lang=&#34;sh&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;cp&#34;&gt;#!/bin/bash
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;k&#34;&gt;if&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;[&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;%DUPLICATI__OPERATIONNAME%&amp;#34;&lt;/span&gt; !&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;List&amp;#34;&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;]&lt;/span&gt;
@@ -47,7 +47,7 @@
   
     &lt;input
       type=&#34;radio&#34;
-      class=&#34;tab-control hidden&#34;
+      class=&#34;tab-control&#34;
       name=&#34;tabs-nc_scripts&#34;
       id=&#34;tabs-nc_scripts-1&#34;
       
@@ -55,7 +55,7 @@
     &lt;label for=&#34;tabs-nc_scripts-1&#34; class=&#34;tab-label&#34;&gt;
       NextcloudOff.sh
     &lt;/label&gt;
-    &lt;div class=&#34;hidden tab-content&#34;&gt;
+    &lt;div class=&#34;tab-content&#34;&gt;
       &lt;p&gt;Script to turn &lt;strong&gt;off&lt;/strong&gt; Nextcloud Maintenance mode&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-sh&#34; data-lang=&#34;sh&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;cp&#34;&gt;#!/bin/bash
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;k&#34;&gt;if&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;[&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;%DUPLICATI__OPERATIONNAME%&amp;#34;&lt;/span&gt; !&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;List&amp;#34;&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;]&lt;/span&gt;
