@@ -5,7 +5,7 @@
 {{ $group := printf "tabs-%s" $id }}
 
 <div class="tabs">
-  {{ range $index, $tab :=  .Scratch.Get $group }}
+  {{ range $index, $tab :=  .Store.Get $group }}
     <input
       type="radio"
       class="tab-control"
